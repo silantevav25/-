@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<!-- 1 -->
+<section class="page hero">
+  <img src="photo.jpg" class="bg-img">
+  <div class="overlay">
+    <h1 class="title">Мы женимся</h1>
+    <p class="date">22 августа 2026</p>
+    <button onclick="playMusic()" class="btn fancy">Музыка</button>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="page">
+  <img src="zags.jpg" class="bg-img">
+  <h2>ЗАГС Адмиралтейского района</h2>
+  <p>Санкт-Петербург, 1-я Красноармейская, 6 лит.Б</p>
+  <p class="time">Время сбора: 15:00</p>
+  <a href="https://yandex.ru/maps/?text=Санкт-Петербург, 1-я Красноармейская, 6 лит.Б"
+     target="_blank" class="btn">КАК ДОБРАТЬСЯ</a>
+</section>
+
+<!-- 3 -->
+<section class="page">
+  <img src="hall.jpg" class="bg-img">
+  <h2>Банкетный зал "SEREBRO"</h2>
+  <p>Греческий проспект, 12</p>
+  <p class="time">Время сбора: 16:30</p>
+  <a href="https://yandex.ru/maps/?text=Греческий проспект 12"
+     target="_blank" class="btn">КАК ДОБРАТЬСЯ</a>
+</section>
+
+<!-- 4 -->
+<section class="page">
+  <img src="drinks.jpg" class="bg-img">
+  <h2>Выберите напитки</h2>
+
+  <!-- Вставь сюда Google форму -->
+  <<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScbtsiyNMcqSJLzmaedB4BnnVLcaSePLVtsHqcQ2giOjeVIxA/viewform?embedded=true" width="640" height="1029" frameborder="0" marginheight="0" marginwidth="0">Загрузка…</iframe>/viewform?embedded=true"
+  width="300" height="400"></iframe>
+
+</section>
+
+<!-- 5 -->
+<section class="page">
+  <img src="invite.jpg" class="bg-img">
+  <h2>Дорогие гости!</h2>
+  <p class="invite-text">
+    Это радостное событие мы хотим отметить в кругу самых близких для нас людей.
+    Будем очень рады, если в этот день вы сможете присутствовать на нашем празднике.
+
+    С любовью, Яков и Виктория ❤️
+  </p>
+</section>
+
+<!-- 6 -->
+<section class="page">
+  <img src="timer.jpg" class="bg-img">
+  <h2>До свадьбы осталось:</h2>
+  <div id="timer"></div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
